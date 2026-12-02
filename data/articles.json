@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "news-mx5g0j1i",
+      "category": "news",
+      "title": "Interim President Rodriguez Announces Pardons for Protest Detainees",
+      "summary": "Delcy Rodriguez said her government will grant pardons to those jailed for opposition protests, a move aimed at fostering democratic coexistence amid ongoing political tension.",
+      "content": "Venezuelan interim president Delcy Rodriguez announced on Tuesday that her administration will grant pardons to individuals jailed for taking part in opposition‑led demonstrations, according to a report by Al Jazeera.\n\nRodriguez delivered the statement during a televised address, saying the measure is intended to foster a sense of \"democratic coexistence\" and to move the country toward a more inclusive political environment.\n\nShe added, \"To those who will benefit from this pardon, I welcome you to democratic life – but a democratic life characterised by responsible, serious politics,\" emphasizing a vision of participation bounded by accountability.\n\nThe announcement did not include a specific timetable nor a count of how many detainees will be released, leaving observers to await further details from the interim government.\n\nRodriguez assumed the interim presidency earlier this year after former president Nicolas Maduro was seized in a United States military operation on January 3, an act widely condemned as a breach of international law but welcomed by many Venezuelans weary of prolonged economic hardship and political repression. The operation sparked diplomatic protests from several nations and intensified calls for a political settlement.\n\nDuring Maduro’s tenure, the government faced accusations of arbitrary arrests, torture and extrajudicial killings, particularly in the context of protests organized by the opposition, and was also alleged to have manipulated electoral processes. International observers also reported irregularities that undermined confidence in the electoral outcome.\n\nThe 2024 presidential vote, which Maduro claimed as a third term, was criticized for lacking transparency and for excluding major opposition candidates, while the opposition coalition released documents suggesting its candidate Edmundo Gonzalez had secured a decisive victory, though official tallies were never disclosed.\n\nOpposition leaders have repeatedly urged Rodriguez to schedule new elections, a demand that remains unmet as her administration has yet to announce a date for a fresh poll.\n\nSince taking office, Rodriguez’s government has begun to free some prisoners detained for prior involvement in opposition activities, a step described by rights groups as partial and insufficient, with concerns persisting about the continued operation of repressive security structures and the lack of accountability for past abuses. Human rights organizations warned that without comprehensive reforms, the risk of renewed detentions remains high.\n\nIn August, the government held its first dialogue with opposition representatives in years, followed by additional rounds in September and the subsequent month. Critics note that prominent figures such as Gonzalez and Maria Corina Machado were excluded from these negotiations. These meetings were the first formal engagement between the government and opposition factions in more than a decade.\n\nThe United States, under President Donald Trump, has intensified its involvement in Venezuelan affairs, asserting control over oil exports and announcing a majority stake in more than 65 billion barrels of Venezuelan reserves. Control over exports gave Washington leverage in negotiations over political concessions. Analysts argue that Washington’s focus has shifted toward economic stabilization rather than immediate democratic reforms.\n\nTrump’s administration outlined a three‑phase strategy that begins with stabilizing the economy, later transitioning to a political shift, and has publicly praised Rodriguez’s government as a model for regime change in other nations. Trump highlighted the interim administration as evidence that external pressure can yield regime change without prolonged conflict.\n\nA Wall Street Journal poll cited in the source indicated that 52 percent of Venezuelans disapprove of Trump’s approach, 69 percent feel democratic restoration is progressing too slowly, and 54 percent oppose the agreement granting the United States extensive control over the country’s oil reserves. The poll reflected widespread skepticism about foreign influence in Venezuela’s internal affairs.\n\nA presidential pardon is an executive power that can nullify criminal convictions, restoring civil rights and often leading to the release of incarcerated individuals. Interim leaders typically assume temporary authority pending the organization of new elections or a transition to a permanent administration.\n\nThe forthcoming pardons represent a tentative step toward easing political tensions, yet the absence of concrete details and the broader context of contested elections, ongoing opposition talks, and foreign involvement suggest that Venezuela’s path to stable democratic coexistence remains uncertain.",
+      "author": "MeridianMatters Newsroom",
+      "date": "2026-12-02",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "images": [],
+      "tags": [
+        "news"
+      ],
+      "featured": true,
+      "status": "published",
+      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters?traffic_source=rss",
+      "sourceTitle": "Venezuela’s interim president announces pardons for jailed protesters",
+      "aiAssisted": true,
+      "editorChecked": true,
+      "wordCount": 671
+    },
+    {
       "id": "news-mx3luuuy",
       "category": "news",
       "title": "Spain's right-wing prepares coalition as Sánchez steps down",
@@ -1175,31 +1199,7 @@
       "aiAssisted": true,
       "editorChecked": true,
       "wordCount": 815
-    },
-    {
-      "id": "finance-mwflr5xo",
-      "category": "finance",
-      "title": "Homeowners weigh heat‑pump sizing amid mis‑calculations",
-      "summary": "BBC News reports that many US homeowners receive heat‑loss estimates that double the true demand, leading to oversized heat pumps, higher costs and uncomfortable temperature swings.",
-      "content": "BBC News reported that a growing number of private homeowners are taking a deeper interest in the calculations that determine the size of a heat‑pump system for their homes. While tradespeople traditionally performed these assessments, more owners are trying to verify the numbers themselves, according to Bill Fiore, founder and chief executive of Cool Calc.\n\nA heat‑loss calculation expresses, in watts, the amount of heat a dwelling loses during cold weather. The figure is derived by analysing each room and factoring in elements such as insulation levels, glazing type and radiator size. This estimate guides the precise sizing of a heat pump, which must match the projected loss to operate efficiently. An undersized unit may struggle to maintain comfort, while an oversized one can waste energy and cause rapid on‑off cycling that leads to noticeable temperature fluctuations.\n\nBackground: Heat pumps work by moving heat from outside air or the ground into a building, using electricity to run a compressor. Their efficiency depends on matching the system’s capacity to the building’s heat‑loss demand; too much capacity results in short, frequent cycles, while too little capacity forces the unit to run continuously, both reducing performance.\n\nIn a recent, yet‑to‑be‑published study involving roughly 75 US homeowners, researchers from Purdue University found that the heat‑loss figures supplied by tradespeople often overstated the required load by a factor of two or more. \"We were surprised,\" said Kevin Kircher, one of the study’s authors. Such overestimation can drive the selection of larger heat‑pump models that consume more power than necessary.\n\nThe financial impact of these miscalculations can be significant. Some homeowners reported paying more than $1,000 (£745) for a heat‑loss survey, with one case reaching $2,500. Beyond the direct cost, oversized systems increase energy consumption and may create an uncomfortable indoor environment. Dan Dempsey, a former senior engineering fellow for a major US heating and cooling provider, observed that larger units tend to cycle frequently, causing rooms to swing away from a target temperature of about 20C and creating a feeling of instability.\n\nHomeowners seeking to avoid these pitfalls can turn to a range of free or low‑cost software tools. Applications such as Cool Calc, AutoHVAC and the UK‑focused web app Heatpunk allow users to draw floor plans, input property details and generate heat‑loss estimates. Heatpunk, for example, lets users model insulation, glazing and radiator dimensions, then suggests heat‑pump models that fit the calculated demand. Andy Rankin, founder and managing director of Midsummer Energy, noted that the app has become a useful marketing channel because it recommends models that his company supplies.\n\nOther UK installers are following a similar approach. Dwellow recently introduced its own heat‑loss estimator, aiming to streamline the survey process. Ian Mclaren, co‑founder and director of Dwellow, argued that a quick “self‑survey” could reduce a professional engineer’s site visit to a half‑hour task, cutting time and expense.\n\nNevertheless, experts caution that professional assessments remain essential. Maurizio Sibilla of the Centre for Advanced Built Environment Research at the University of the West of England, Bristol, emphasized that better installer practices, clearer customer information and improved calculation methods are needed, rather than expecting homeowners to perform the engineering themselves. He also highlighted the value of providing post‑installation performance data to reassure owners that the system operates as intended.\n\nFrom the installer’s perspective, Adam Chapman, chief geek at Heat Geek, warned that DIY calculations can lead to “over‑intellectualising” the process. He argued that a thorough professional survey is more likely to uncover hidden issues such as un‑foamed retrofitted windows or missing cavity‑wall insulation—problems that are difficult for owners to detect without expert inspection.\n\nBackground: Accurate heat‑loss estimation typically involves assessing a building’s envelope, including walls, roof, floor, windows and doors, and accounting for ventilation losses. The resulting figure guides the selection of a heat‑pump unit whose rated capacity aligns with the calculated demand, ensuring optimal efficiency and comfort.\n\nOverall, the trend toward greater homeowner involvement reflects a desire for transparency and cost control, but the prevalence of inaccurate estimates underscores the need for reliable tools and qualified professionals to verify calculations before finalising a heat‑pump installation.",
-      "author": "MeridianMatters Newsroom",
-      "date": "2026-11-13",
-      "image": "",
-      "imageAlt": "",
-      "imageCredit": "",
-      "images": [],
-      "tags": [
-        "finance"
-      ],
-      "featured": false,
-      "status": "published",
-      "sourceName": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy43zk3kk04o?at_medium=RSS&at_campaign=rss",
-      "sourceTitle": "Heat pumps: How much heat does your home really need?",
-      "aiAssisted": true,
-      "editorChecked": true,
-      "wordCount": 680
     }
   ],
-  "lastUpdated": "2026-11-30T18:35:42.639Z"
+  "lastUpdated": "2026-12-02T01:28:02.938Z"
 }
