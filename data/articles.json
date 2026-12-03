@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "health-mx769ivm",
+      "category": "health",
+      "title": "England offers nasal flu vaccine to thousands of one‑year‑olds in trial",
+      "summary": "A study across 133 GP practices will give the nasal flu vaccine to about 3,000 one‑year‑olds to see if it can be added to the NHS programme, as health officials warn of a sharp rise in flu cases.",
+      "content": "Thousands of one‑year‑old children in England are being invited to receive a nasal flu vaccine this winter as part of a research programme that aims to determine whether the product can be recommended for routine use by the National Health Service. The invitation is being extended to families across the country through their local general‑practice surgeries.\n\nHealth officials have warned of an early and steep increase in flu activity, describing it as a \"horrible spike\" and noting that hospital admissions are unusually high for this point in the season. The warning has heightened the urgency of evaluating additional protective measures for the youngest children.\n\nThe trial, known as FluSNIFF‑Toddler, involves 133 general‑practice surgeries and seeks to vaccinate up to 3,000 toddlers aged twelve months. General practitioners will contact families to explain the study and arrange participation. Each child will attend two appointments: one in which the actual nasal spray is administered and another in which a placebo spray is given. Researchers will then compare the frequency of medical visits for wheezing in the four weeks following each administration.\n\nThe vaccine is delivered as a painless spray that is squirted into the nostril, a method already used for children aged two and older and for those with certain chronic conditions. At present, most one‑year‑olds are not eligible for a free flu jab on the NHS, although infants with specific heart or kidney problems can receive it. The nasal formulation offers an alternative to injectable vaccines, which can be more challenging for very young children.\n\nIf the study demonstrates sufficient effectiveness and safety, the NHS could extend free provision to all one‑year‑olds as early as the following year, joining the existing programme for children two years and older and for high‑risk groups. Such a change would represent the first time the nasal spray is offered universally to children under two on the NHS.\n\nOne family highlighted the potential benefit of the vaccine. Ronnie Buller was admitted to intensive care last winter after contracting flu at fifteen months old. His mother, Danni, recalled, \"One minute he just had a temperature, and the next he was being rushed to hospital,\" adding that his eyes rolled upwards and he stopped responding, prompting an emergency call. The rapid deterioration underscored the seriousness of flu in this age group.\n\nRonnie experienced severe seizures, was placed in an induced coma and required ventilation. He has since made a full recovery, though his mother says the experience will stay with her. The case illustrates why researchers are keen to explore preventive options that could reduce the need for intensive care among toddlers.\n\nProfessor Lucy Chappell of the National Institute for Health and Care Research commented, \"Running this trial through local GP practices makes it easier for families to take part close to home. We want to make research available for people in every postcode.\" The Minister of State for Public Health and Patient Safety, Dame Diana Johnson, said the trial has the potential to change how the youngest children are protected.\n\nPreliminary research conducted the previous year involved around 1,000 children under the age of two, providing early data on acceptability and logistics. The experience gained from that volunteer group helped shape the current design, including the use of a dummy spray as a control.\n\nSchool‑age children normally receive the flu vaccine at school, with a catch‑up option available in pharmacies from 1 December for those who miss the school programme. Families interested in the toddler study can contact the research team by phone or email to learn whether their child meets the eligibility criteria and to arrange the two required visits.\n\nVaccinating young children helps reduce the spread of influenza because they are often key transmitters. The nasal spray works by stimulating an immune response in the lining of the nose, offering protection without an injection. This route can be suitable for children who fear needles and can be given in a primary‑care setting.\n\nThe outcome of the FluSNIFF‑Toddler trial will inform whether the NHS adds the nasal vaccine to its routine schedule for one‑year‑olds, a development reported by BBC News. The findings will be reviewed by health authorities before any national recommendation is made.",
+      "author": "MeridianMatters Newsroom",
+      "date": "2026-12-03",
+      "image": "",
+      "imageAlt": "",
+      "imageCredit": "",
+      "images": [],
+      "tags": [
+        "health"
+      ],
+      "featured": true,
+      "status": "published",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+      "sourceTitle": "Thousands of one-year-olds invited for flu vaccine across England",
+      "aiAssisted": true,
+      "editorChecked": true,
+      "wordCount": 697
+    },
+    {
       "id": "news-mx5g0j1i",
       "category": "news",
       "title": "Interim President Rodriguez Announces Pardons for Protest Detainees",
@@ -1175,31 +1199,7 @@
       "aiAssisted": true,
       "editorChecked": true,
       "wordCount": 986
-    },
-    {
-      "id": "news-mwfllk7c",
-      "category": "news",
-      "title": "US Commerce Secretary Under Fire Over Nvidia Spy Scandal",
-      "summary": "Treasury and congressional leaders question Commerce Secretary Howard Lutnick’s handling of Nvidia chip export controls after revelations of a Chinese spy’s link to co‑founder Jensen Huang.",
-      "content": "The controversy surrounding Nvidia’s senior leadership has drawn intense scrutiny to the U.S. Department of Commerce. Howard Lutnick, the current commerce secretary, is being pressed by officials from the Treasury and Congress over what they describe as a failure to act decisively on export restrictions for Nvidia’s advanced chips, which are considered critical to national security.\n\nTreasury Secretary Scott Bessent publicly blamed Lutnick’s department for the United States not imposing export limits on certain Nvidia processors destined for China. In an interview with CNBC, Bessent said the commerce secretary’s office \"has the pen\" on export decisions and urged lawmakers to inquire about the agency’s internal procedures. He added that he had supported placing the Singapore‑based firm Megaspeed on the blacklist for months, a move that Lutnick’s team has not yet finalized despite concerns about the company’s ties to a suspected Chinese intelligence operative.\n\nThe scandal intensified after Nvidia co‑founder Jensen Huang resigned on a Thursday, handing interim control to chief financial officer Colette Kress. Huang’s departure followed reports that he had multiple personal relationships, including one with Alice Huang, who is alleged to be a Chinese spy. The board’s statement praised Huang’s \"profound\" contributions but omitted any reference to the espionage allegations.\n\nCongressional leaders from both parties have called for accountability. Republican Senator John Curtis questioned whether the commerce department is acting in the American public’s interest, while Senator John Cornyn demanded a thorough investigation and suggested that “heads should roll.” Senate Democratic leader Chuck Schumer urged both Nvidia and the administration to explain whether U.S. security was compromised and why the administration delayed action after learning of Huang’s alleged connection to the spy. House Democratic leader Hakeem Jeffries requested a classified briefing for all members of Congress regarding the matter.\n\nThe White House is also weighing whether to remove Lutnick from his post, according to the Associated Press. The administration’s internal discussions have been triggered by an intelligence report that circulated among senior Trump officials, highlighting the relationship between Jensen Huang and Alice Huang. Lutnick is slated to testify before a congressional committee next month, shortly after the former Nvidia chief is expected to appear before lawmakers.\n\nBackground: Export controls are regulatory tools used by governments to restrict the transfer of certain technologies, goods, or services to foreign entities deemed a risk to national security. In the context of advanced semiconductor chips, such controls aim to prevent adversarial nations from acquiring hardware that could enhance military capabilities or accelerate artificial‑intelligence development.\n\nBackground: Nvidia’s high‑performance AI chips are integral to training sophisticated machine‑learning models. Because of their computational power, they are viewed as strategic assets in the United States’ competition with China to dominate next‑generation artificial intelligence. Limiting foreign access to these chips has been a longstanding policy goal to curb potential military applications abroad.\n\nThe political fallout extends beyond the commerce department. President Trump’s personal relationship with Jensen Huang has resurfaced, with reports indicating that the president called Huang two days before his resignation and urged him to retain his position. Senator Schumer questioned what the president knew when he invited Huang aboard Air Force One for a state visit to Beijing earlier in the year, emphasizing the need for transparency about personal ties influencing policy.\n\nRepublican Senate Banking Committee chair Tim Scott has sent letters to both Lutnick and the former Nvidia chief, citing recent reports that raise “serious concerns about our national security and the protection of sensitive US technology.” House Foreign Affairs Committee chair Brian Mast noted that congressional staff had coordinated with Nvidia to schedule Huang’s testimony, while House Speaker Mike Johnson said a growing consensus in Congress favors tighter chip export limits to China.\n\nJohnson told reporters at the Capitol that “I think there’s a developing consensus in Congress that is an important position to take.“ This sentiment reflects broader legislative efforts, with lawmakers pushing for at least four bills aimed at tightening export controls on advanced chips.\n\nThe scandal has also reverberated in China, where Huang enjoyed a celebrity status. Social‑media platforms recorded a surge of posts following his resignation, and the microblogging site Weibo logged more than 400 million posts overnight. During a 2026 visit, vendors in Beijing capitalised on his fame by selling photographs and offering special menus, underscoring his influence in the Chinese market.\n\nAnalysts note that Chinese AI firms are now seeking Nvidia chip capacity outside mainland China, attempting to mitigate the impact of tighter U.S. export controls. Beijing continues to develop domestic alternatives, including through Huawei, though experts say Chinese chips remain less efficient for training cutting‑edge AI models.\n\nThe ongoing investigations and congressional hearings are expected to clarify the extent of any security breaches and determine whether further actions, such as adding Megaspeed to the blacklist or imposing broader export restrictions, will be taken. The Guardian reported on the developments, highlighting the complex interplay between corporate conduct, national security, and political accountability.",
-      "author": "MeridianMatters Newsroom",
-      "date": "2026-11-13",
-      "image": "",
-      "imageAlt": "",
-      "imageCredit": "",
-      "images": [],
-      "tags": [
-        "news"
-      ],
-      "featured": true,
-      "status": "published",
-      "sourceName": "The Guardian",
-      "sourceUrl": "https://www.theguardian.com/technology/2026/nov/13/nvidia-scandal-sparks-us-national-security-concerns-china",
-      "sourceTitle": "Nvidia scandal: US treasury chief blames Lutnick’s commerce department over alleged lack of action",
-      "aiAssisted": true,
-      "editorChecked": true,
-      "wordCount": 815
     }
   ],
-  "lastUpdated": "2026-12-02T01:28:02.938Z"
+  "lastUpdated": "2026-12-03T06:27:34.170Z"
 }
